@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://self-insight-coaching-lp.pages.dev/sitemap.xml
